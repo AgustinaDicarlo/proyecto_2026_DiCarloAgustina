@@ -1,6 +1,6 @@
 
 function obtenerCarrito(){
-    const obtenerCarrito = localStorage.getItem("carrito");
+    const carritoGuardado = localStorage.getItem("carrito");
     if(carritoGuardado === null){
         return [];
     }
@@ -44,7 +44,7 @@ function agregarProducto(id){
     guardarCarrito(carrito);
 
     //muestra un cartelito de costado
-    swal.fire({
+    Swal.fire({
         toast: true,
         position: "top-end",
         icon: "success",

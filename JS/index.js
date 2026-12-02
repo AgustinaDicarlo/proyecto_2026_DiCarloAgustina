@@ -10,7 +10,7 @@ function mostrarProductos(){
         grilla.innerHTML +=`
         <article class="card">
             <img src="${producto.imagen}" alt="${producto.nombre}">
-            <div class="card-info>
+            <div class="card-info">
             <span class="categoria">${producto.categoria}</span>
             <h3>${producto.nombre}</h3>
             <p>${producto.descripcion}</p>
