@@ -69,6 +69,12 @@ function eliminarProducto(id){
 
 
 
+function vaciarCarrito(){
+    guardarCarrito([]);
+}
+
+
+
 function calcularTotal() {
     const carrito = obtenerCarrito();
     let total = 0;

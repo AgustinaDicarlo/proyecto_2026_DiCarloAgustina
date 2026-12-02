@@ -4,8 +4,77 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-    
+
+<!-- ################################# HEADER ################################# -->
+
+    <header>
+        <div class="contenedor barra-nav">
+            <div class="logo"><span>Tiendita de Arte</span></div>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li>
+                        <a href="finalizar.html" class="icono-carrito">
+                            <i class="fa-solid fa-cart-shopping"></i> Carrito 
+                            <span id="contador-carrito" class="contador">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+<!-- ################################# MAIN ################################# -->
+
+    <main class="contenedor">
+        <h2 class="titulo-seccion">Finalizar compra</h2>
+
+        <div class="bloque-checkout">
+
+            <section class="resumen-carrito">
+                <h3>Tu carrito</h3>
+                <div id="lista-carrito"></div>
+
+                <p class="total">Total: <span id="total-carrito">%0</span></p>
+                <button class="boton-secundario" onclick="vaciarCarrito(); mostrarCarrito();">
+                    <i class="fa-solid fa-trash-can"></i> Vaciar carrito
+                </button>
+            </section>
+
+            <section class="formulario-compra">
+                <h3>Tus datos</h3>
+
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Ej: queseyo">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="queseyo@gmail.com">
+
+                <button class="boton" onclick="finalizarCompra();">
+                    <i class="fa-solid fa-circle-check"></i>
+                </button>
+            </section>
+
+        </div>
+
+    </main>
+
+<!-- ################################# FOOTER #################################  -->
+
+    <footer>
+        <p class="copyright">&copy; 2026 TalentoTech Store</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/finalizar.js"></script>
 </body>
 </html>
